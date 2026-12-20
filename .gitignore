@@ -63,3 +63,6 @@ src/generated
 .agents/
 .claude/
 .windsurf/
+
+.postman
+postman/
