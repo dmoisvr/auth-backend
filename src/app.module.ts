@@ -7,6 +7,8 @@ import { UsersModule } from './modules/users/users.module.js';
 import { TestModule } from './modules/test/test.module.js';
 import { BcryptModule } from './modules/bcrypt/bcrypt.module.js';
 import { SessionsModule } from './modules/sessions/sessions.module.js';
+import { TokensModule } from './modules/tokens/tokens.module.js';
+import { EmailsModule } from './modules/emails/emails.module.js';
 
 @Module({
     imports: [
@@ -24,6 +26,8 @@ import { SessionsModule } from './modules/sessions/sessions.module.js';
         TestModule,
         BcryptModule,
         SessionsModule,
+        TokensModule,
+        EmailsModule,
     ],
     controllers: [],
     providers: [],
